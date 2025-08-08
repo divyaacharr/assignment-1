@@ -1,0 +1,32 @@
+{
+  "aggrement_value": {
+    "recall": 0.0,
+    "true_matches": 0,
+    "total_cases": 2
+  },
+  "aggrement_start_date": {
+    "recall": 0.0,
+    "true_matches": 0,
+    "total_cases": 2
+  },
+  "aggrement_end_date": {
+    "recall": 0.0,
+    "true_matches": 0,
+    "total_cases": 2
+  },
+  "renewal_notice_(days)": {
+    "recall": 0.0,
+    "true_matches": 0,
+    "total_cases": 2
+  },
+  "party_one": {
+    "recall": 0.0,
+    "true_matches": 0,
+    "total_cases": 2
+  },
+  "party_two": {
+    "recall": 0.0,
+    "true_matches": 0,
+    "total_cases": 2
+  }
+}
